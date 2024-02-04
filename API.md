@@ -3,5 +3,4 @@
 - Postman
 - Apigee
 - JMeter
-- Ping API
 - vREST
