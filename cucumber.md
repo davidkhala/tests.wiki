@@ -1,3 +1,4 @@
-https://cucumber.io/
+# [cucumber](https://cucumber.io/)
+- Subsidiary of SmartBear
 
-Subsidiary of SmartBear
+[Pricing](https://cucumber.io/tools/cucumberstudio/pricing/): $32/Month 
