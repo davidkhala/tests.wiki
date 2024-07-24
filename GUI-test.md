@@ -1,3 +1,5 @@
+# [Puppeteer](https://pptr.dev/)
+
 # Selenium HQ
 It includes tools and frameworks that allow for web browser testing. Selenium HQ offers a framework for the W3C WebDriver specification, a platform and language neutral coding interface that works with all of the main web browsers, including Chrome, FireFox, Safari, Edge.
 
