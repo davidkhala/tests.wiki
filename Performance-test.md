@@ -1,7 +1,11 @@
 # Load test
 > under expected normal load conditions.
+## Vendor
 [LoadNinja](https://loadninja.com/)
 - SmartBear subsidiary
+
+OpenText Professional Performance Engineering
+- aka. LoadRunner
 
 # Stress Test
 > under extreme conditions
