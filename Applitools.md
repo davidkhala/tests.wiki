@@ -9,3 +9,5 @@ Features
   - It enables frontend teams for A/B experiments
 - Accessibility Testing
 - Deploy to on-prem supported
+
+[Integration](https://applitools.com/platform/integrations/)
